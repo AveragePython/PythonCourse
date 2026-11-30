@@ -24,8 +24,8 @@
 
 | № | Тема | Теория | Практикум | Код |
 |---|---|---|---|---|
-| 00.01.T | Что такое программирование и языки. Свойства Python. | [YouTube]([[https://www.youtube.com/watch?v=m5_9SF_mXP8]])) |
-| 01.01.T | Что такое операторы и какие они бывают. Переменные. [YouTube]([[https://www.youtube.com/watch?v=LAZqQEjRXtg]])) |
+| 00.01.T | Что такое программирование и языки. Свойства Python | [YouTube](https://www.youtube.com/watch?v=m5_9SF_mXP8) | — | — |
+| 01.01.T | Что такое операторы и какие они бывают. Переменные | [YouTube](https://www.youtube.com/watch?v=LAZqQEjRXtg) | — | — |
 
 
 - [Полный курс (теория + практикумы)]([[https://www.youtube.com/watch?v=LAZqQEjRXtg&list=PLXUzKHTGNtdw&pp=sAgC]])) — для тех, кто идёт по порядку
