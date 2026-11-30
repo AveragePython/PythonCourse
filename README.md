@@ -28,5 +28,5 @@
 | 01.01.T | Что такое операторы и какие они бывают. Переменные | [YouTube](https://www.youtube.com/watch?v=LAZqQEjRXtg) | — | — |
 
 
-- [Полный курс (теория + практикумы)]([[https://www.youtube.com/watch?v=LAZqQEjRXtg&list=PLXUzKHTGNtdw&pp=sAgC]])) — для тех, кто идёт по порядку
-- [Только теория]([[https://www.youtube.com/watch?v=LAZqQEjRXtg&list=PLc6_CnkDCu2k&pp=sAgC]])) — для повторения и подготовки
+- [Полный курс (теория + практикумы)] [YouTube](https://www.youtube.com/watch?v=LAZqQEjRXtg&list=PLXUzKHTGNtdw&pp=sAgC) — для тех, кто идёт по порядку
+- [Только теория] [YouTube]([https://www.youtube.com/watch?v=m5_9SF_mXP8](https://www.youtube.com/watch?v=LAZqQEjRXtg&list=PLc6_CnkDCu2k&pp=sAgC)) — для повторения и подготовки
